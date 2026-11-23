@@ -8,7 +8,7 @@
       inherit pkgs;
       settings = {
         logo = {
-          source = "~/NixOS/boykisser.txt";
+          source = "~/NixOS/assets/boykisser.txt";
           type = "file";
         };
         display = {

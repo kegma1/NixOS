@@ -1,4 +1,4 @@
 {
   # flake.wallpaper = ../Cat_at_Play.png;
-  flake.wallpaper = ../sushi.jpg;
+  flake.wallpaper = ../assets/sushi.jpg;
 }
