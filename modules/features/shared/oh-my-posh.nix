@@ -8,8 +8,6 @@
     config,
     ...
   }: let
-    selfpkgs = self.packages."${pkgs.stdenv.hostPlatform.system}";
-    colors = config.lib.stylix.colors;
   in {
     programs.oh-my-posh = {
       enable = true;
@@ -23,23 +21,23 @@
             segments = [
               {
                 type = "session";
-                background = "#${colors.base01}";
-                foreground = "#${colors.base05}";
+                background = "0";
+                foreground = "default";
                 style = "plain";
                 template = " {{ .UserName }}@{{ .HostName }} ";
               }
               {
                 type = "path";
-                background = "#${colors.base02}";
-                foreground = "#${colors.base05}";
+                background = "18";
+                foreground = "default";
                 style = "plain";
                 properties.style = "full";
                 template = " {{ .Path }} ";
               }
               {
                 type = "executiontime";
-                background = "#${colors.base03}";
-                foreground = "#${colors.base05}";
+                background = "19";
+                foreground = "default";
                 style = "plain";
                 template = " {{ .FormattedMs }} ";
                 options = {
@@ -50,8 +48,8 @@
               }
               {
                 type = "git";
-                background = "#${colors.base05}";
-                foreground = "#${colors.base01}";
+                background = "white";
+                foreground = "black";
                 template = "{{ .UpstreamIcon }} {{ .HEAD }}{{if .BranchStatus }} {{ .BranchStatus }}{{ end }}{{ if .Working.Changed }}  {{ .Working.String }}{{ end }}{{ if and (.Working.Changed) (.Staging.Changed) }} |{{ end }}{{ if .Staging.Changed }}  {{ .Staging.String }}{{ end }}{{ if gt .StashCount 0 }}  {{ .StashCount }}{{ end }} ";
                 options = {
                   fetch_status = true;
@@ -69,8 +67,8 @@
                 type = "os";
                 style = "plain";
                 foreground_templates = [
-                  "{{if ne .Code 0}}#${colors.base08}{{end}}"
-                  "{{if eq .Code 0}}#${colors.base05}{{end}}"
+                  "{{if ne .Code 0}}red{{end}}"
+                  "{{if eq .Code 0}}default{{end}}"
                 ];
                 background = "transparent";
                 template = "{{ .Icon }}  ";
