@@ -40,6 +40,7 @@
         font_family = "Iosevka Nerd Font";
         shell = lib.getExe pkgs.zsh;
 
+        auto_reload_config = 0.1;
         window_padding_width = 10;
         allow_remote_control = "yes";
         shell_integration = "enabled";
