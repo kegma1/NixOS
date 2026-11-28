@@ -28,24 +28,24 @@
               }
               {
                 type = "path";
-                background = "18";
+                background = "darkGray";
                 foreground = "default";
                 style = "plain";
                 properties.style = "full";
                 template = " {{ .Path }} ";
               }
-              {
-                type = "executiontime";
-                background = "19";
-                foreground = "default";
-                style = "plain";
-                template = " {{ .FormattedMs }} ";
-                options = {
-                  threshold = 500;
-                  style = "austin";
-                  always_enabled = false;
-                };
-              }
+              # {
+              #   type = "executiontime";
+              #   background = "gray";
+              #   foreground = "default";
+              #   style = "plain";
+              #   template = " {{ .FormattedMs }} ";
+              #   options = {
+              #     threshold = 500;
+              #     style = "austin";
+              #     always_enabled = false;
+              #   };
+              # }
               {
                 type = "git";
                 background = "white";
