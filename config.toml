@@ -1,0 +1,20 @@
+[config]
+
+[config.wallpaper]
+set = true
+command = "noctalia msg wallpaper-set {{ image }}"
+
+[templates.quickshell]
+input_path = '~/NixOS/templates/quickshell.json'
+output_path = '~/.config/quickshell/colors.json'
+
+[templates.kitty]
+input_path = '~/NixOS/templates/kitty-colors.conf'
+output_path = '~/.config/kitty/themes/Matugen.conf'
+post_hook = "pkill -SIGUSR1 kitty"
+
+[templates.helix]
+input_path = '~/NixOS/templates/helix.toml'
+output_path = '~/.config/helix/themes/matugen.toml'
+
+

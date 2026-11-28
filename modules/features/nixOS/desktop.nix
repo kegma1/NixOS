@@ -14,6 +14,7 @@
     imports = with self.homeModules; [
       kitty
       noctalia
+      matugen
       # waybar
       # fuzzel
       # wlogout

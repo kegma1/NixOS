@@ -86,6 +86,6 @@
         "x-scheme-handler/unknown" = "librewolf.desktop";
       };
     };
-    stylix.targets.librewolf.profileNames = ["Kennet"];
+    # stylix.targets.librewolf.profileNames = ["Kennet"];
   };
 }

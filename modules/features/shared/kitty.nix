@@ -10,9 +10,14 @@
     ];
 
     programs.kitty = {
+      # themeFile = "Matugen";
       enable = true;
       shellIntegration.enableZshIntegration = true;
       enableGitIntegration = true;
+      extraConfig = ''
+        include ~/.config/kitty/themes/Matugen.conf
+      '';
+
       keybindings = let
         mod =
           if pkgs.stdenv.hostPlatform.isDarwin

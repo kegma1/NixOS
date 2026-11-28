@@ -37,7 +37,6 @@
       libnotify
       playerctl
       quickshell
-      matugen
       kdePackages.qtdeclarative
       (pkgs.writeShellScriptBin "fixisaac"
         ''

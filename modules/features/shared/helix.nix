@@ -40,6 +40,7 @@
         };
       };
       settings = {
+        theme = "matugen";
         editor = {
           bufferline = "multiple";
           soft-wrap.enable = true;
