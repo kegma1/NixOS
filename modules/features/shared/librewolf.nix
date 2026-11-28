@@ -15,6 +15,7 @@
       };
       profiles.Kennet = {
         userChrome = ''
+          * { border-radius: 0px !important; }
           #TabsToolbar { display: none !important;}
           #sidebar-splitter { width: 5px !important; }
           #sidebar-panel-header { display: none !important; }
