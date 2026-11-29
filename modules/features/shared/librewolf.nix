@@ -20,7 +20,6 @@
           @import url("file:///home/kennet/.librewolf/Kennet/chrome/websites/bitwarden.css");
           @import url("file:///home/kennet/.librewolf/Kennet/chrome/websites/github.css");
           @import url("file:///home/kennet/.librewolf/Kennet/chrome/websites/youtube.css");
-          * { border-radius: 0px !important; }
         '';
         userChrome = ''
           * { border-radius: 0px !important; }
