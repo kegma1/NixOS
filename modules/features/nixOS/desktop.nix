@@ -15,6 +15,7 @@
       kitty
       noctalia
       matugen
+      gtk
       # waybar
       # fuzzel
       # wlogout

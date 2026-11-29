@@ -7,13 +7,21 @@
   flake.homeModules.librewolf = {pkgs, ...}: {
     programs.librewolf = {
       enable = true;
-      policies.ExtensionSettings = {
-        "{c5aac142-6134-4857-81a9-6a5fc9da2355}" = {
-          install_url = "https://addons.mozilla.org/firefox/downloads/latest/gruvbox-d-m/latest.xpi";
-          installation_mode = "force_installed";
-        };
-      };
+      # policies.ExtensionSettings = {
+      #   "{c5aac142-6134-4857-81a9-6a5fc9da2355}" = {
+      #     install_url = "https://addons.mozilla.org/firefox/downloads/latest/gruvbox-d-m/latest.xpi";
+      #     installation_mode = "force_installed";
+      #   };
+      # };
       profiles.Kennet = {
+        userContent = ''
+          @import url("file:///home/kennet/.librewolf/Kennet/chrome/colors.css");
+
+          @import url("file:///home/kennet/.librewolf/Kennet/chrome/websites/bitwarden.css");
+          @import url("file:///home/kennet/.librewolf/Kennet/chrome/websites/github.css");
+          @import url("file:///home/kennet/.librewolf/Kennet/chrome/websites/youtube.css");
+          * { border-radius: 0px !important; }
+        '';
         userChrome = ''
           * { border-radius: 0px !important; }
           #TabsToolbar { display: none !important;}
@@ -24,13 +32,13 @@
             min-width: 0 !important;
             padding: 0 !important;
           }
-
         '';
         extensions = {
           packages = with inputs.firefox-addons.packages."${pkgs.stdenv.hostPlatform.system}"; [
             bitwarden
             ublock-origin
             sidebery
+            pywalfox
           ];
         };
         settings = {
@@ -42,6 +50,7 @@
           "sidebar.position_start" = false;
           "extensions.autoDisableScopes" = 0;
           "browser.toolbars.bookmarks.visibility" = "never";
+          "toolkit.legacyUserProfileCustomizations.stylesheets" = true;
         };
 
         search.force = true;
@@ -87,6 +96,5 @@
         "x-scheme-handler/unknown" = "librewolf.desktop";
       };
     };
-    # stylix.targets.librewolf.profileNames = ["Kennet"];
   };
 }

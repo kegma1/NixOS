@@ -30,3 +30,12 @@ post_hook = 'gsettings set org.gnome.desktop.interface gtk-theme ""; gsettings s
 input_path = '~/NixOS/templates/gtk-colors.css'
 output_path = '~/.config/gtk-4.0/colors.css'
 post_hook = '~/.config/matugen/post-hook-scripts/gtk-themes-reload.sh'
+
+[templates.firefox-website-colors]
+input_path = '~/NixOS/templates/firefox-colors.css'
+output_path = '/home/kennet/.librewolf/Kennet/chrome/colors.css'
+
+[templates.pywalfox]
+input_path = '~/NixOS/templates/pywalfox-colors.json'
+output_path = '~/.cache/wal/colors.json'
+post_hook = 'pywalfox update'
