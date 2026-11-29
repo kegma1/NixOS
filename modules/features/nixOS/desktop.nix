@@ -21,6 +21,7 @@
     ];
     home.packages = [
       pkgs.wl-clipboard
+      pkgs.wooz
     ];
 
     programs.mpv.enable = true;

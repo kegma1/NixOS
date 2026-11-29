@@ -169,6 +169,7 @@
           # "Mod+S".spawn-sh = "pkill fuzzel || fuzzel";
           # "Mod+P".spawn-sh = "pkill wlogout || wlogout";
           "Mod+P".spawn-sh = "noctalia msg panel-toggle session";
+          "Mod+M".spawn-sh = "${lib.getExe pkgs.wooz} --invert-scroll";
           "Mod+Return".spawn-sh = lib.getExe pkgs.kitty;
           "Mod+E".spawn-sh = lib.getExe pkgs.nautilus;
           "Mod+Q".close-window = _: {};
