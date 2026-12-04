@@ -36,7 +36,6 @@
           packages = with inputs.firefox-addons.packages."${pkgs.stdenv.hostPlatform.system}"; [
             bitwarden
             ublock-origin
-            sidebery
             pywalfox
           ];
         };
@@ -50,6 +49,8 @@
           "extensions.autoDisableScopes" = 0;
           "browser.toolbars.bookmarks.visibility" = "never";
           "toolkit.legacyUserProfileCustomizations.stylesheets" = true;
+          "sidebar.verticalTabs" = true;
+          "sidebar.visibility" = "hide-sidebar";
         };
 
         search.force = true;
