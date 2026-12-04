@@ -158,7 +158,12 @@
           }
         ];
 
-        layer-rules = [ ];
+        layer-rules = [
+          {
+            matches = [{namespace = "^noctalia-backdrop";}];
+            place-within-backdrop = true;
+          }
+        ];
 
         xwayland-satellite.path =
           lib.getExe pkgs.xwayland-satellite;
@@ -171,7 +176,7 @@
           "Mod+P".spawn-sh = "noctalia msg panel-toggle session";
           "Mod+M".spawn-sh = "${lib.getExe pkgs.wooz} --invert-scroll";
           "Mod+Return".spawn-sh = lib.getExe pkgs.kitty;
-          "Mod+E".spawn-sh = lib.getExe pkgs.nautilus;
+          "Mod+E".spawn-sh = "${lib.getExe pkgs.nautilus} --new-window";
           "Mod+Q".close-window = _: {};
           "Mod+alt+Z".spawn-sh = "app.zen_browser.zen";
           "Mod+Z".spawn-sh = "librewolf";
