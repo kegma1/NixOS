@@ -107,7 +107,7 @@
           border = {
             on = _: {};
             width = 2;
-            active-color = "#000000";
+            active-color = "#404040";
             inactive-color = "#000000";
           };
           shadow = {
@@ -121,6 +121,7 @@
               };
             };
             color = "#000000";            
+            inactive-color = "#000000";
           };
           always-center-single-column = _: {};
         };
