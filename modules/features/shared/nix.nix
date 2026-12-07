@@ -29,6 +29,7 @@
     packages.myNh = inputs.wrapper-modules.wrappers.nh.wrap {
       inherit pkgs;
       flake = "$HOME/NixOS";
+      searchChannel = "nixos-unstable";
     };
   };
 }
