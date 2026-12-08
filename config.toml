@@ -39,3 +39,8 @@ output_path = '/home/kennet/.librewolf/Kennet/chrome/colors.css'
 input_path = '~/NixOS/templates/pywalfox-colors.json'
 output_path = '~/.cache/wal/colors.json'
 post_hook = 'pywalfox update'
+
+[templates.waybar]
+input_path = '~/NixOS/templates/colors.css'
+output_path = '~/.config/waybar/colors.css'
+post_hook = 'pkill -SIGUSR2 waybar'

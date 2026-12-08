@@ -8,13 +8,10 @@
     pkgs,
     config,
     ...
-  }: let
-    selfpkgs = self.packages."${pkgs.stdenv.hostPlatform.system}";
-  in {
-    stylix.targets.waybar.addCss = false;
+  }: {
     programs.waybar = {
       enable = true;
-      systemd.enable = true;
+      # systemd.enable = true;
       style =
         lib.mkAfter
         /*
@@ -27,7 +24,7 @@
           }
 
           window#waybar {
-            background-color: alpha(@base00, ${toString config.stylix.opacity.desktop});
+            background-color: alpha(@base00, 0.95);
             color: @base05;
             opacity: 0.99;
           }

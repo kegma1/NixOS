@@ -16,7 +16,7 @@
       noctalia
       matugen
       gtk
-      # waybar
+      waybar
       # fuzzel
       # wlogout
     ];
