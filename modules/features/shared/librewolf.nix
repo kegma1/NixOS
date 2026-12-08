@@ -37,6 +37,7 @@
             bitwarden
             ublock-origin
             pywalfox
+            vimium
           ];
         };
         settings = {

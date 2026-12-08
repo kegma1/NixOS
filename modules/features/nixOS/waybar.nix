@@ -18,6 +18,8 @@
         css
         */
         ''
+          @import "colors.css";
+
           * {
             all: unset;
             font-family: "Iosevka Nerd Font Propo", monospace;
