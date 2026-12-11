@@ -17,6 +17,7 @@
       matugen
       gtk
       waybar
+      mango
       # fuzzel
       # wlogout
     ];

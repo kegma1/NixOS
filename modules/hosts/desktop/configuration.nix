@@ -14,6 +14,7 @@
     imports = [
       self.nixosModules.desktopHardware
       self.nixosModules.niri
+      self.nixosModules.mango
       self.nixosModules.zen
       self.nixosModules.discord
       self.nixosModules.gaming

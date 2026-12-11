@@ -8,6 +8,7 @@
       inputs.nix-flatpak.nixosModules.nix-flatpak
       inputs.stylix.nixosModules.stylix
       inputs.nix-index-database.nixosModules.default
+      inputs.mangowm.nixosModules.mango
       self.nixosModules.desktopConfiguration
       self.nixosModules.myHomeManager
     ];
