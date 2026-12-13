@@ -4,9 +4,7 @@
   inputs,
   ...
 }: {
-  flake.homeModules.zsh = {pkgs, ...}: let
-    selfpkgs = self.packages."${pkgs.stdenv.hostPlatform.system}";
-  in {
+  flake.homeModules.zsh = {pkgs, ...}: {
     imports = [self.homeModules.oh-my-posh];
     programs.zsh = {
       enable = true;

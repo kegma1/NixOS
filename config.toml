@@ -44,3 +44,17 @@ post_hook = 'pywalfox update'
 input_path = '~/NixOS/templates/colors.css'
 output_path = '~/.config/waybar/colors.css'
 post_hook = 'pkill -SIGUSR2 waybar'
+
+[templates.tmux]
+input_path = '~/NixOS/templates/tmux-colors.conf'
+output_path = '~/.config/tmux/generated.conf'
+post_hook = 'tmux source-file ~/.config/tmux/generated.conf'
+
+[templates.foot]
+input_path = '~/NixOS/templates/foot-colors.ini'
+output_path = '~/.config/matugen/generated/foot-colors.ini'
+post_hook   = '''
+  pkill -SIGUSR1 foot
+  ln -nfs "$HOME/.config/matugen/generated/foot-colors.ini" "$HOME/.config/foot/foot-colors.ini"
+  touch "$HOME/.config/foot/foot.ini" || :
+'''

@@ -88,7 +88,7 @@
       };
     };
     xdg.mimeApps = {
-      enable = pkgs.stdenv.isLinux;
+      enable = pkgs.stdenv.hostPlatform.isLinux;
       defaultApplications = {
         "text/html" = "librewolf.desktop";
         "x-scheme-handler/http" = "librewolf.desktop";

@@ -18,6 +18,7 @@
       gtk
       waybar
       mango
+      foot
       # fuzzel
       # wlogout
     ];

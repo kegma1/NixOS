@@ -8,6 +8,7 @@
   in {
     imports = [
       self.homeModules.helix
+      self.homeModules.tmux
     ];
     home.packages = [
       pkgs.chafa
@@ -36,7 +37,6 @@
 
       # podman/docker shit
       pkgs.dive
-      pkgs.podman-tui
       pkgs.podman-desktop
       pkgs.podman-compose
 
@@ -58,15 +58,6 @@
         P = "~/Projekts";
       };
       
-    };
-
-    programs.tmux = {
-      enable = true;
-      clock24 = true;
-      baseIndex = 1;
-      mouse = true;
-      shell = "${pkgs.zsh}/bin/zsh";
-      prefix = "C-space";
     };
 
     programs.nix-your-shell = {

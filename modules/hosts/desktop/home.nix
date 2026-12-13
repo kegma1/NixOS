@@ -25,7 +25,6 @@
 
     home.packages = with pkgs; [
       lavat
-      alacritty
       spotify
       localsend
       libva-utils
