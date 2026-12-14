@@ -1,4 +1,5 @@
 {
+  lib,
   inputs,
   self,
   ...
@@ -9,7 +10,9 @@
     imports = [
       self.homeModules.helix
       self.homeModules.tmux
+      self.homeModules.zsh
     ];
+   
     home.packages = [
       pkgs.chafa
       pkgs.htop

@@ -5,10 +5,6 @@
   ...
 }: {
   flake.homeModules.kitty = {pkgs, ...}: {
-    imports = [
-      self.homeModules.zsh
-    ];
-
     programs.kitty = {
       # themeFile = "Matugen";
       enable = true;

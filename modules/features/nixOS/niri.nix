@@ -130,14 +130,26 @@
           {
             clip-to-geometry = true;
           }
+          # {
+          #   matches = [ { is-active = false; } ];
+          #   opacity = 0.80;
+          #   background-effect.blur = true;
+          #   background-effect.xray = true;
+          # }
+          # {
+          #   matches = [{app-id = "^kitty$"; is-active = true;}];
+          #   opacity = 0.95;
+          #   background-effect.blur = true;
+          #   background-effect.xray = true;
+          # }
           {
-            matches = [ { is-active = false; } ];
-            opacity = 0.80;
+            matches = [{app-id = "^kitty$";}];
+            opacity = 0.95;
             background-effect.blur = true;
             background-effect.xray = true;
           }
           {
-            matches = [{app-id = "^kitty$"; is-active = true;}];
+            matches = [{app-id = "^foot$";}];
             opacity = 0.95;
             background-effect.blur = true;
             background-effect.xray = true;

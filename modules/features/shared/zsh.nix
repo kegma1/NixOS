@@ -6,6 +6,8 @@
 }: {
   flake.homeModules.zsh = {pkgs, ...}: {
     imports = [self.homeModules.oh-my-posh];
+    
+    home.sessionVariables = { SHELL = lib.getExe pkgs.zsh; };
     programs.zsh = {
       enable = true;
       autosuggestion.enable = true;
