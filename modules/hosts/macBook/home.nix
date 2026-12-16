@@ -8,6 +8,7 @@
       kitty
       cli
       obsidian
+      matugen
       librewolf
     ];
     services.podman.enable = true;

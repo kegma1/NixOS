@@ -33,7 +33,7 @@ post_hook = '~/.config/matugen/post-hook-scripts/gtk-themes-reload.sh'
 
 [templates.firefox-website-colors]
 input_path = '~/NixOS/templates/firefox-colors.css'
-output_path = '/home/kennet/.librewolf/Kennet/chrome/colors.css'
+output_path = '~/.librewolf/Kennet/chrome/colors.css'
 
 [templates.pywalfox]
 input_path = '~/NixOS/templates/pywalfox-colors.json'
