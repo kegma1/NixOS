@@ -61,23 +61,40 @@
         cursor.xcursor-theme = "Adwaita";
         outputs = {
           "DP-1" = {
+            focus-at-startup = _: {};
             layout.default-column-width = {proportion = 0.666667;};
             mode = "2560x1440@164.999";
             position = _: {
               props = {
-                x = 440;
-                y = -1440;
+                x = 0;
+                y = 0;
               };
+              # props = {
+              #   x = 440;
+              #   y = -1440;
+              # };
             };
           };
 
+          # "DP-2" = {
+          #   layout.default-column-width = {proportion = 0.5;};
+          #   focus-at-startup = _: {};
+          #   mode = "3440x1440@174.962";
+          #   position = _: {
+          #     props = {
+          #       x = 0;
+          #       y = 0;
+          #     };
+          #   };
+          # };
           "DP-2" = {
-            layout.default-column-width = {proportion = 0.5;};
             focus-at-startup = _: {};
-            mode = "3440x1440@174.962";
+            layout.default-column-width = {proportion = 1.0;};
+            mode = "1920x1080@143.981";
+            transform = "90";
             position = _: {
               props = {
-                x = 0;
+                x = -1080;
                 y = 0;
               };
             };
