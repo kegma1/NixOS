@@ -16,7 +16,8 @@
     ];
 
     programs.helix.languages.language-server.nixd.config.nixd.options = {
-      home-manager.expr = ''(builtins.getFlake (toString ./.)).nixosConfigurations."desktop".options.home-manager.users.type.getSubOptions []'';
+      home-manager.expr = ''(builtins.getFlake (builtins.toString ./.)).homeConfigurations."kennet".options'';
+      nixos.expr = ''(builtins.getFlake (builtins.toString ./.)).nixosConfigurations."desktop".options'';
     };
 
     qt.enable = true;
