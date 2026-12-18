@@ -26,11 +26,16 @@
         set -gq @thm_fg                           "#eee0d5"
         set -gq @thm_primary                      "#fcb974"
         set -gq @thm_inverse_primary              "#855318"
+        set -gq @thm_secondary                    "#ff00ff"
+        set -gq @thm_tertiary                     "#ff00ff"
         set -gq @thm_surface_low                  "#211a14"
         set -gq @thm_surface                      "#261e18"
         set -gq @thm_surface_variant              "#302921"
         set -gq @thm_outline                      "#50453a"
         set -gq @thm_text_variant                 "#d5c3b5"
+
+        set -gq @thm_error                        "#ff0000"
+        set -gq @thm_on_error                     "#ff0000"
 
         set -g status-style                       "bg=#{@thm_bg},fg=#{@thm_fg}"
         set -g window-active-style                "bg=#{@thm_bg},fg=#{@thm_fg}"
@@ -78,6 +83,9 @@
         set -g status-left-length "100"
         set -g status-right-length "100"
         
+        set -g status-right "#[fg=#{@thm_primary},bg=#{@thm_bg},nobold,nounderscore,noitalics]#[fg=#{@thm_bg},bg=#{@thm_primary},nobold,nounderscore,noitalics]  #[fg=#{@thm_fg},bg=#{@thm_surface}] #W #{?client_prefix,#[bg=colour1],#[bg=colour7]}#[fg=#{@thm_bg}]  #[fg=#{@thm_fg},bg=#{@thm_surface}] #S "
+        # set -g status-left "#[bg=black] #[bg=red] #[bg=green] #[bg=yellow] #[bg=blue] #[bg=magenta] #[bg=cyan] #[bg=white] "
+        set -g status-left ""
        '';
     };
   };
