@@ -82,11 +82,30 @@
         set -g status-justify "left"
         set -g status-left-length "100"
         set -g status-right-length "100"
+
+        # Panes
+        set -g pane-border-style "fg=#{@thm_surface}"
+        set -g pane-active-border-style "fg=#{@thm_outline}"        
+
+        # Windows
+        set -g window-status-activity-style "fg=#{@thm_fg},bg=#{@thm_bg},none"
+        set -g window-status-separator ""
+        set -g window-status-style "fg=#{@thm_fg},bg=#{@thm_bg},none"
         
+        # Statusline - current window
+        set -g window-status-current-format "#[fg=#{@thm_bg},bg=#{@thm_primary},nobold,nounderscore,noitalics] #I #[fg=#{@thm_fg},bg=#{@thm_surface}] #[fg=#{thm_cyan},bg=#{thm_bg}]#(echo '#{pane_current_path}' | rev | cut -d'/' -f-2 | rev) #[fg=#{thm_magenta},bg=#{thm_bg}]"
+
+        # Statusline - other windows
+        set -g window-status-format "#[fg=#{@thm_bg},bg=colour7] #I #[fg=#{@thm_fg},bg=#{@thm_surface}] #W "
+
+        # Statusline - right side
         set -g status-right "#[fg=#{@thm_primary},bg=#{@thm_bg},nobold,nounderscore,noitalics]#[fg=#{@thm_bg},bg=#{@thm_primary},nobold,nounderscore,noitalics]  #[fg=#{@thm_fg},bg=#{@thm_surface}] #W #{?client_prefix,#[bg=colour1],#[bg=colour7]}#[fg=#{@thm_bg}]  #[fg=#{@thm_fg},bg=#{@thm_surface}] #S "
-        # set -g status-left "#[bg=black] #[bg=red] #[bg=green] #[bg=yellow] #[bg=blue] #[bg=magenta] #[bg=cyan] #[bg=white] "
+
+        # Statusline - left side (empty)
         set -g status-left ""
-       '';
+
+        set -g status-position top
+      '';
     };
   };
 }
