@@ -12,7 +12,7 @@
         main = {
           include = "~/.config/foot/foot-colors.ini";
           dpi-aware = "yes";
-          font = "Iosevka Nerd Font:size=15";
+          font = "ComicShannsMono Nerd Font:size=15";
           shell = lib.getExe pkgs.zsh;
 
         };
