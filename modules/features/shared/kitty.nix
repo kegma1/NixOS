@@ -37,8 +37,8 @@
         "${mod}+p" = "previous_tab";
       };
       settings = {
-        font_size = 15;
-        font_family = "Iosevka Nerd Font";
+        font_size = 20;
+        font_family = "ComicShannsMono Nerd Font";
         shell = lib.getExe pkgs.zsh;
 
         auto_reload_config = 0.1;
