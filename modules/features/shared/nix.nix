@@ -28,7 +28,7 @@
   perSystem = {pkgs, ...}: {
     packages.myNh = inputs.wrapper-modules.wrappers.nh.wrap {
       inherit pkgs;
-      flake = "$HOME/NixOS";
+      flake = "$HOME/NixConfigs";
       searchChannel = "nixos-unstable";
     };
   };
