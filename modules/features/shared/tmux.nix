@@ -1,10 +1,15 @@
-
 {
   inputs,
   self,
   ...
 }: {
   flake.homeModules.tmux = {pkgs, ...}: {
+    imports = [
+      self.homeModules.tms
+    ];
+
+    programs.tms.enable = true;
+
     programs.tmux = {
       enable = true;
       clock24 = true;
