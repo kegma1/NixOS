@@ -14,7 +14,6 @@
     ];
    
     home.packages = [
-      selfpkgs.tatr
       pkgs.chafa
       pkgs.htop
       pkgs.tree
@@ -46,6 +45,8 @@
 
       selfpkgs.myGit
       selfpkgs.myFastfetch
+      selfpkgs.tatr
+      selfpkgs.stackcalc
     ];
 
     programs.nnn = {
