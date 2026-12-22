@@ -4,7 +4,7 @@
   self,
   ...
 }: {
-  flake.homeModules.cli = {pkgs, ...}: let
+  flake.homeModules.cli = {pkgs, self', ...}: let
     selfpkgs = self.packages."${pkgs.stdenv.hostPlatform.system}";
   in {
     imports = [
@@ -14,6 +14,7 @@
     ];
    
     home.packages = [
+      selfpkgs.tatr
       pkgs.chafa
       pkgs.htop
       pkgs.tree
