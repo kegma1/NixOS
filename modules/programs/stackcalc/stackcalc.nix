@@ -1,7 +1,8 @@
 {
+  inputs,
   ...
 }: {
-    perSystem = { pkgs, ... }: {
-      packages.stackcalc = pkgs.callPackage ./_default.nix { };
+    perSystem = { system, ... }: {
+      packages.stackcalc = inputs.stackcalc.packages.${system}.default;
     };
 }

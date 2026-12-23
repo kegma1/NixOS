@@ -381,6 +381,19 @@
     },
     "nixpkgs_2": {
       "locked": {
+        "lastModified": 1797493581,
+        "narHash": "sha256-TqYGLvvevR9E1EF4SG3Juq2yTNZ3bhzbSDR5BchNoX4=",
+        "rev": "1e69be93f90631933f1b6cb823bc985c152d2575",
+        "type": "tarball",
+        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1144026.1e69be93f906/nixexprs.tar.zst"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst"
+      }
+    },
+    "nixpkgs_3": {
+      "locked": {
         "lastModified": 1795371335,
         "narHash": "sha256-oa2P5WZer1A4wuhatl92JyHHEjrrOdIyuvTuI5LUi9Q=",
         "owner": "NixOS",
@@ -431,6 +444,7 @@
         "nix-flatpak": "nix-flatpak",
         "nix-index-database": "nix-index-database",
         "nixpkgs": "nixpkgs",
+        "stackcalc": "stackcalc",
         "stylix": "stylix",
         "wrapper-modules": "wrapper-modules"
       }
@@ -455,6 +469,24 @@
       "original": {
         "owner": "wlrfx",
         "repo": "scenefx",
+        "type": "github"
+      }
+    },
+    "stackcalc": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_2"
+      },
+      "locked": {
+        "lastModified": 1798040910,
+        "narHash": "sha256-u/1fmfvCmpaAsaTtdxKGOZ8/I7m61NOq4RBZcUOKCo8=",
+        "owner": "kegma1",
+        "repo": "stackcalc",
+        "rev": "e4d45b7b202d0e918b33501df4ce6aa3b34d8d8f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "kegma1",
+        "repo": "stackcalc",
         "type": "github"
       }
     },
@@ -588,7 +620,7 @@
     },
     "wrapper-modules": {
       "inputs": {
-        "nixpkgs": "nixpkgs_2"
+        "nixpkgs": "nixpkgs_3"
       },
       "locked": {
         "lastModified": 1796515603,
