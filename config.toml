@@ -5,53 +5,53 @@ set = true
 command = "noctalia msg wallpaper-set {{ image }}"
 
 [templates.quickshell]
-input_path = '~/NixOS/templates/quickshell.json'
+input_path = '~/NixConfigs/templates/quickshell.json'
 output_path = '~/.config/quickshell/colors.json'
 
 [templates.kitty]
-input_path = '~/NixOS/templates/kitty-colors.conf'
+input_path = '~/NixConfigs/templates/kitty-colors.conf'
 output_path = '~/.config/kitty/themes/Matugen.conf'
 post_hook = "pkill -SIGUSR1 kitty"
 
 [templates.helix]
-input_path = '~/NixOS/templates/helix.toml'
+input_path = '~/NixConfigs/templates/helix.toml'
 output_path = '~/.config/helix/themes/matugen.toml'
 
 [templates.prismlauncher]
-input_path = '~/NixOS/templates/prismlauncher.json'
+input_path = '~/NixConfigs/templates/prismlauncher.json'
 output_path = '~/.local/share/PrismLauncher/themes/Matugen/theme.json'
 
 [templates.gtk3]
-input_path = '~/NixOS/templates/gtk-colors.css'
+input_path = '~/NixConfigs/templates/gtk-colors.css'
 output_path = '~/.config/gtk-3.0/colors.css'
 post_hook = 'gsettings set org.gnome.desktop.interface gtk-theme ""; gsettings set org.gnome.desktop.interface gtk-theme adw-gtk3-{{mode}}'
 
 [templates.gtk4]
-input_path = '~/NixOS/templates/gtk-colors.css'
+input_path = '~/NixConfigs/templates/gtk-colors.css'
 output_path = '~/.config/gtk-4.0/colors.css'
 post_hook = '~/.config/matugen/post-hook-scripts/gtk-themes-reload.sh'
 
 [templates.firefox-website-colors]
-input_path = '~/NixOS/templates/firefox-colors.css'
+input_path = '~/NixConfigs/templates/firefox-colors.css'
 output_path = '~/.librewolf/Kennet/chrome/colors.css'
 
 [templates.pywalfox]
-input_path = '~/NixOS/templates/pywalfox-colors.json'
+input_path = '~/NixConfigs/templates/pywalfox-colors.json'
 output_path = '~/.cache/wal/colors.json'
 post_hook = 'pywalfox update'
 
 [templates.waybar]
-input_path = '~/NixOS/templates/colors.css'
+input_path = '~/NixConfigs/templates/colors.css'
 output_path = '~/.config/waybar/colors.css'
 post_hook = 'pkill -SIGUSR2 waybar'
 
 [templates.tmux]
-input_path = '~/NixOS/templates/tmux-colors.conf'
+input_path = '~/NixConfigs/templates/tmux-colors.conf'
 output_path = '~/.config/tmux/generated.conf'
 post_hook = 'tmux source-file ~/.config/tmux/generated.conf'
 
 [templates.foot]
-input_path = '~/NixOS/templates/foot-colors.ini'
+input_path = '~/NixConfigs/templates/foot-colors.ini'
 output_path = '~/.config/matugen/generated/foot-colors.ini'
 post_hook   = '''
   pkill -SIGUSR1 foot
